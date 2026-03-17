@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Purification Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game">
+        <div id="header">
+            <img id="logo" src="charity-water-logo.svg" alt="charity: water">
+            <h1>Purifier Simulator</h1>
+        </div>
+        <div id="stats">
+            <div>Credits: <span id="credits">0</span></div>
+            <div>Score: <span id="score">0</span></div>
+            <div>Bucket: <span id="bucket-water">0</span>/<span id="bucket-capacity">10</span>L (<span id="bucket-type">empty</span>)</div>
+        </div>
+        <div id="screens">
+            <!-- River Screen -->
+            <div id="river-screen" class="screen active">
+                <div id="river">River</div>
+                <div id="grass"></div>
+            </div>
+            <!-- Purifier Screen -->
+            <div id="purifier-screen" class="screen">
+                <div id="purifier-grid">
+                    <div id="sky"></div>
+                    <div id="middle">
+                        <div id="solar-panel">Solar Panel</div>
+                    </div>
+                    <div id="bottom">
+                        <div id="purified-tank">Purified Tank<br><span id="tank-water">0</span>/<span id="tank-capacity">30</span>L</div>
+                        <div id="purifier">Purifier<br><span id="purifier-water">0</span>/<span id="purifier-capacity">20</span>L</div>
+                        <div id="generator">Generator</div>
+                        <div id="battery">Battery<br><span id="battery-charge">0</span>/<span id="battery-capacity">50</span></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Shop Screen -->
+            <div id="shop-screen" class="screen">
+                <div id="shop-shelves">
+                    <div class="shelf">
+                        <h3>Upgrades</h3>
+                        <div class="item" data-item="purifier-upgrade">Purifier Upgrade - 50 credits</div>
+                        <div class="item" data-item="tank-upgrade">Tank Upgrade - 40 credits</div>
+                        <div class="item" data-item="generator-upgrade">Generator Upgrade - 30 credits</div>
+                        <div class="item" data-item="battery-upgrade">Battery Upgrade - 35 credits</div>
+                        <div class="item" data-item="solar-panel">Solar Panel - 60 credits</div>
+                    </div>
+                    <div class="shelf">
+                        <h3>Bucket Upgrades</h3>
+                        <div class="item" data-item="bucket-upgrade">Bucket Upgrade - 20 credits</div>
+                    </div>
+                    <div class="shelf">
+                        <h3>Donation</h3>
+                        <div id="donation-bucket">Donation Bucket</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="nav">
+            <button id="nav-river">River</button>
+            <button id="nav-purifier">Purifier</button>
+            <button id="nav-shop">Shop</button>
+        </div>
+        <div id="inventory">
+            <div class="slot" data-slot="0"></div>
+            <div class="slot" data-slot="1"></div>
+            <div class="slot" data-slot="2"></div>
+            <div class="slot" data-slot="3"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

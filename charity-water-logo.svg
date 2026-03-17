@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 90">
+  <!-- Gold square background with rounded corners -->
+  <rect x="10" y="15" width="75" height="75" fill="#FFD700" rx="6"/>
+  
+  <!-- Water droplet symbol inside square -->
+  <path d="M 47.5 30 Q 35 45 35 58 Q 35 70 40 75 Q 43.5 80 47.5 80 Q 51.5 80 55 75 Q 60 70 60 58 Q 60 45 47.5 30 Z" fill="white" stroke="white" stroke-width="0.5"/>
+  
+  <!-- Horizontal line through droplet -->
+  <line x1="35" y1="50" x2="60" y2="50" stroke="white" stroke-width="2"/>
+  
+  <!-- Text "charity: water" -->
+  <text x="100" y="48" font-family="Georgia, serif" font-size="34" font-weight="400" fill="#333333" letter-spacing="2">charity: water</text>
+  
+  <!-- Text "SUPPORTER" below -->
+  <text x="100" y="75" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333333" letter-spacing="1">SUPPORTER</text>
+</svg>

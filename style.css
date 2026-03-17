@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #87CEEB;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#game {
+    width: 100%;
+    max-width: 800px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    max-height: 90vh;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 8px;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #007bff;
+    flex-shrink: 0;
+    min-height: 100px;
+}
+
+#logo {
+    width: 280px;
+    height: auto;
+    margin: 0;
+    display: block;
+}
+
+#header h1 {
+    margin: 0;
+    color: #333;
+    font-size: 0px;
+    line-height: 1;
+    display: none;
+}
+
+#nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 4px 5px;
+    background-color: #f0f0f0;
+    gap: 3px;
+    flex-shrink: 0;
+}
+
+#nav button {
+    padding: 4px 8px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 11px;
+    flex: 1;
+}
+
+#nav button:hover {
+    background-color: #0056b3;
+}
+
+#stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 4px 5px;
+    background-color: #e9ecef;
+    font-size: 11px;
+    flex-shrink: 0;
+    line-height: 1.2;
+}
+
+#inventory {
+    display: flex;
+    justify-content: center;
+    padding: 4px 5px;
+    background-color: #f8f9fa;
+    gap: 3px;
+    flex-shrink: 0;
+}
+
+.slot {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background-color: white;
+    font-size: 9px;
+    flex-shrink: 0;
+}
+
+.slot.equipped {
+    border-color: yellow;
+    background-color: #fffacd;
+}
+
+#screens {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+}
+
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    overflow-y: auto;
+}
+
+.screen.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* River Screen */
+#river-screen {
+    display: flex;
+}
+
+#river {
+    flex: 1;
+    background-color: #1E90FF;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+}
+
+#grass {
+    flex: 3;
+    background-color: #32CD32;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+}
+
+/* Purifier Screen */
+#purifier-grid {
+    display: grid;
+    grid-template-rows: 1fr 2fr 3fr;
+    height: 100%;
+}
+
+#sky {
+    background-color: #E0F6FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+#middle {
+    background-color: #D2B48C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#solar-panel {
+    background-color: #FFD700;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#bottom {
+    background-color: #F5DEB3;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+#purified-tank {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    background-color: #ADD8E6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid #000;
+    margin: 10px;
+}
+
+#purifier {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    background-color: #C0C0C0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid #000;
+    margin: 10px;
+}
+
+#generator {
+    grid-column: 3;
+    grid-row: 1;
+    background-color: #A0522D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid #000;
+    margin: 10px;
+}
+
+#battery {
+    grid-column: 3;
+    grid-row: 2;
+    background-color: #228B22;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid #000;
+    margin: 10px;
+}
+
+/* Shop Screen */
+#shop-shelves {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.shelf {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.shelf h3 {
+    margin-bottom: 10px;
+}
+
+.item {
+    background-color: #f8f9fa;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border: 1px solid #dee2e6;
+}
+
+.item:hover {
+    background-color: #e9ecef;
+}
+
+#donation-bucket {
+    background-color: #FFD700;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid #000;
+}
